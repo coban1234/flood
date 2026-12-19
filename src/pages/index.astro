@@ -1,18 +1,13 @@
 ---
 import Base from "../layouts/Base.astro";
-import { SITE_ORIGIN, brand, vancouver, newYork } from "../data/site";
+import { SITE_ORIGIN, brand, vancouver } from "../data/site";
 ---
 
 <Base
-  title={`${brand.name} — 24/7 water damage response`}
-  description="24/7 water damage restoration. Choose Metro Vancouver or New York."
+  title={`${brand.name} | Water Damage Restoration`}
+  description="Choose your service region for water damage restoration. Find local emergency contact details and services for Metro Vancouver or New York."
   canonical={`${SITE_ORIGIN}/`}
   lang="en"
-  alternates={[
-    { lang: "en-CA", href: `${SITE_ORIGIN}${vancouver.path}/` },
-    { lang: "en-US", href: `${SITE_ORIGIN}${newYork.path}/` },
-    { lang: "x-default", href: `${SITE_ORIGIN}/` },
-  ]}
   jsonLd={[
     {
       "@context": "https://schema.org",
@@ -31,11 +26,11 @@ import { SITE_ORIGIN, brand, vancouver, newYork } from "../data/site";
   <main id="main" style="min-height:100svh;display:grid;place-items:center;padding:2rem">
     <div style="width:min(28rem,100%)">
       <p class="eyebrow">{brand.name}</p>
-      <h1 class="display">24/7 water damage response</h1>
-      <p class="lede">Looks like you're near Vancouver. Choose a market — we will not force a redirect.</p>
+      <h1 class="display">Water damage restoration</h1>
+      <p class="lede">Choose a service region. Metro Vancouver is the live market. New York is listed for later and is not open yet.</p>
       <div class="stack">
-        <a class="btn btn--call" href={`${vancouver.path}/`} style="width:100%">Vancouver & Fraser Valley →</a>
-        <a class="btn btn--ghost" href={`${newYork.path}/`} style="width:100%">New York →</a>
+        <a class="btn btn--call" href={`${vancouver.path}/`} style="width:100%">Metro Vancouver services →</a>
+        <a class="btn btn--ghost" href="/us/new-york/" style="width:100%">New York →</a>
       </div>
     </div>
   </main>

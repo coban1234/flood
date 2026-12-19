@@ -11,13 +11,12 @@ export function getStaticPaths() {
 const guide = getGuide(Astro.params.slug!);
 if (!guide) throw new Error("Unknown guide");
 const path = `/guides/${guide.slug}/`;
-const fullTitle = `${guide.title} | ${brand.name}`;
-const title = fullTitle.length > 60 ? guide.title : fullTitle;
+const title = guide.seoTitle;
 ---
 
 <MarketLayout
   title={title}
-  description={guide.dek}
+  description={guide.meta}
   path={path}
   jsonLd={[
     {
@@ -47,8 +46,8 @@ const title = fullTitle.length > 60 ? guide.title : fullTitle;
         <p class="lede">{guide.dek}</p>
         {guide.body.map((p) => <p>{p}</p>)}
         <p>
-          Metro Vancouver service:
-          <a href={`${vancouver.path}/services/structural-drying/`}>structural drying</a>
+          Metro Vancouver:
+          <a href={guide.relatedService}>{guide.relatedLabel}</a>
           ·
           <a href={`${vancouver.path}/pricing/`}>published rates</a>
         </p>

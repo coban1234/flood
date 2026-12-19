@@ -1,15 +1,14 @@
 ---
 import MarketLayout from "../../../../layouts/MarketLayout.astro";
 import Breadcrumbs from "../../../../components/Breadcrumbs.astro";
-import DropletTrace from "../../../../components/DropletTrace.astro";
 import { SITE_ORIGIN, brand, vancouver } from "../../../../data/site";
 
 const path = `${vancouver.path}/buildings/stack-leaks/`;
 ---
 
 <MarketLayout
-  title={`Stack Leak Response Metro Vancouver | ${brand.name}`}
-  description="How a stack leak moves through a low-rise strata, and how we sequence three units in one night."
+  title={`Strata Stack Leak Response Metro Vancouver | ${brand.shortName}`}
+  description="Learn how a plumbing stack leak can affect multiple strata units and how restoration teams coordinate assessment in Metro Vancouver."
   path={path}
 >
   <main id="main">
@@ -23,19 +22,23 @@ const path = `${vancouver.path}/buildings/stack-leaks/`;
       />
     </div>
     <section class="hero">
-      <div class="wrap" style="max-width:42rem">
+      <div class="wrap prose">
         <p class="eyebrow">Multi-unit</p>
-        <h1 class="display">Stack leaks</h1>
+        <h1 class="display">Strata stack leak response in Metro Vancouver</h1>
         <p class="lede">
-          A third-floor waste or supply failure is a corridor job by morning. We map wet units, contain common property,
-          and extract before the elevator rush.
+          A supply stack carries water to fixtures. A waste stack carries drainage away. Either can wet more than one
+          unit. The number of affected units is confirmed on site, not assumed in advance.
         </p>
         <p>
-          Diagnosis is a meter in the cavity, not a stain on the ceiling. Coordination is keys, quiet hours, and a file
-          the council can read. Call {vancouver.phoneDisplay} if water is still moving.
+          Assessment usually needs access to the units that show water, plus common areas if they are wet. The building
+          contact coordinates keys and notices. Residents should not force a riser closet.
+        </p>
+        <p>
+          See <a href={`${vancouver.path}/buildings/multi-unit-response/`}>multi-unit water damage response</a>
+          and <a href={`${vancouver.path}/buildings/`}>strata water damage</a>.
+          Call {vancouver.phoneDisplay} if water is still moving.
         </p>
       </div>
     </section>
-    <DropletTrace />
   </main>
 </MarketLayout>

@@ -1,20 +1,19 @@
 ---
 import MarketLayout from "../../../../layouts/MarketLayout.astro";
 import Breadcrumbs from "../../../../components/Breadcrumbs.astro";
-import DropletTrace from "../../../../components/DropletTrace.astro";
 import { SITE_ORIGIN, brand, vancouver } from "../../../../data/site";
 
 const path = `${vancouver.path}/buildings/`;
 const pages = [
-  { href: "stack-leaks/", title: "Stack leaks", body: "The most common multi-unit loss." },
-  { href: "multi-unit-response/", title: "Multi-unit response", body: "One loss, three units, one sequence." },
-  { href: "who-pays/", title: "Who pays", body: "Strata corporation vs owner. Not legal advice." },
+  { href: "stack-leaks/", title: "Strata stack leak response", body: "How a stack leak can affect more than one unit." },
+  { href: "multi-unit-response/", title: "Multi-unit water damage response", body: "Access, triage and per-unit documentation." },
+  { href: "who-pays/", title: "Who pays for strata water damage in BC?", body: "Questions about bylaws, insurance and deductibles. Not legal advice." },
 ];
 ---
 
 <MarketLayout
-  title={`Strata Water Damage Metro Vancouver | ${brand.name}`}
-  description="Stack leaks, multi-unit response, and who pays in BC strata. Dedicated path for boards and property managers."
+  title={`Strata Water Damage Metro Vancouver | ${brand.shortName}`}
+  description="Water damage across strata units? Learn about response coordination, documentation and restoration for Metro Vancouver property managers."
   path={path}
 >
   <main id="main">
@@ -30,22 +29,27 @@ const pages = [
     <section class="hero">
       <div class="wrap">
         <p class="eyebrow">Strata · boards · property managers</p>
-        <h1 class="display">Buildings</h1>
+        <h1 class="display">Strata water damage restoration in Metro Vancouver</h1>
         <p class="lede">
-          Vocabulary is strata here. The URL stays /buildings/ when New York opens. Boards and property managers use
-          the 24/7 line — a person answers, not a voicemail.
+          A leak in a strata building can affect several units and common property. We coordinate access with the
+          building contact, document affected areas and discuss the next steps for drying and repairs. Responsibility
+          for costs depends on the circumstances.
+        </p>
+        <p>
+          Call <a href={`tel:${vancouver.phoneTel}`}>{vancouver.phoneDisplay}</a> if water is still moving.
+          Managers can also use the <a href={`${vancouver.path}/contact/`}>contact page</a>.
         </p>
         <div class="tiles">
           {
             pages.map((p) => (
               <a class="tile" href={p.href}>
                 <div class="tile__label">{p.title}</div>
+                <p class="tile__summary">{p.body}</p>
               </a>
             ))
           }
         </div>
       </div>
     </section>
-    <DropletTrace />
   </main>
 </MarketLayout>

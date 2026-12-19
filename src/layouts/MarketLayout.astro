@@ -4,7 +4,7 @@ import AlertBand from "../components/AlertBand.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import ThumbBar from "../components/ThumbBar.astro";
-import { SITE_ORIGIN, brand, vancouver } from "../data/site";
+import { SITE_ORIGIN, vancouver, vancouverBusiness } from "../data/site";
 
 interface Props {
   title: string;
@@ -16,25 +16,7 @@ interface Props {
 
 const { title, description, path, jsonLd = [], noindex = false } = Astro.props;
 const canonical = `${SITE_ORIGIN}${path}`;
-const org = {
-  "@context": "https://schema.org",
-  "@type": ["LocalBusiness", "EmergencyService"],
-  "@id": `${SITE_ORIGIN}/#org`,
-  name: brand.name,
-  telephone: vancouver.phoneTel,
-  url: `${SITE_ORIGIN}${vancouver.path}/`,
-  areaServed: { "@type": "AdministrativeArea", name: "Metro Vancouver" },
-  availableLanguage: "en-CA",
-  openingHours: "Mo-Su 00:00-23:59",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: vancouver.streetAddress,
-    addressLocality: "Vancouver",
-    addressRegion: "BC",
-    postalCode: vancouver.postalCode,
-    addressCountry: "CA",
-  },
-};
+const org = vancouverBusiness;
 ---
 
 <Base
@@ -42,10 +24,7 @@ const org = {
   description={description}
   canonical={canonical}
   lang={vancouver.locale}
-  alternates={[
-    { lang: "en-CA", href: canonical },
-    { lang: "x-default", href: `${SITE_ORIGIN}/` },
-  ]}
+  alternates={[{ lang: "en-CA", href: canonical }]}
   jsonLd={[org, ...jsonLd]}
   noindex={noindex}
 >

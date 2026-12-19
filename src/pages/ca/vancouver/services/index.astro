@@ -1,7 +1,7 @@
 ---
 import MarketLayout from "../../../../layouts/MarketLayout.astro";
 import Breadcrumbs from "../../../../components/Breadcrumbs.astro";
-import { SITE_ORIGIN, brand, vancouver } from "../../../../data/site";
+import { SITE_ORIGIN, vancouver } from "../../../../data/site";
 import { services } from "../../../../data/services";
 import { servicePhotos } from "../../../../data/servicePhotos";
 import { Image } from "astro:assets";
@@ -10,15 +10,15 @@ const path = `${vancouver.path}/services/`;
 ---
 
 <MarketLayout
-  title={`Water Damage Services Metro Vancouver | ${brand.name}`}
-  description={`Nine restoration services in Metro Vancouver. Extraction through rebuild. Call ${vancouver.phoneDisplay}.`}
+  title="Water Damage Restoration Services Metro Vancouver"
+  description="Explore water extraction, structural drying, mould remediation and repair services in Metro Vancouver. Find the right response for your property."
   path={path}
 >
   <main id="main">
     <div class="wrap">
       <Breadcrumbs
         crumbs={[
-          { name: brand.shortName, href: `${SITE_ORIGIN}${vancouver.path}/` },
+          { name: "Calder", href: `${SITE_ORIGIN}${vancouver.path}/` },
           { name: "Metro Vancouver", href: `${SITE_ORIGIN}${vancouver.path}/` },
           { name: "Services" },
         ]}
@@ -27,8 +27,11 @@ const path = `${vancouver.path}/services/`;
     <section class="hero">
       <div class="wrap">
         <p class="eyebrow">Metro Vancouver</p>
-        <h1 class="display">Services</h1>
-        <p class="lede">Emergency through rebuild, one crew. Photographs carry the work. Call if water is moving.</p>
+        <h1 class="display">Water damage restoration services</h1>
+        <p class="lede">
+          Explore water extraction, structural drying, mould remediation and repair options for Metro Vancouver
+          properties. The right next step depends on the water source and the materials affected.
+        </p>
         <div class="tiles">
           {
             services.map((s) => (
@@ -42,7 +45,8 @@ const path = `${vancouver.path}/services/`;
                     loading="lazy"
                   />
                 </div>
-                <div class="tile__label">{s.name}</div>
+                <div class="tile__label">{s.h1}</div>
+                <p class="tile__summary">{s.intro}</p>
               </a>
             ))
           }

@@ -14,7 +14,7 @@ const tileSizes = "(min-width: 1024px) 21rem, (min-width: 480px) 50vw, 100vw";
 
 <MarketLayout
   title={`About ${brand.name} Metro Vancouver`}
-  description={`24/7 water damage restoration in Metro Vancouver. A person answers, a crew is on the road, and we dry to a documented target. Call ${vancouver.phoneDisplay}.`}
+  description="Learn about Calder Restoration's Metro Vancouver team, water damage services and documentation process. Find contact and coverage information."
   path={path}
 >
   <main id="main">
@@ -29,25 +29,23 @@ const tileSizes = "(min-width: 1024px) 21rem, (min-width: 480px) 50vw, 100vw";
     <section class="hero">
       <div class="wrap prose">
         <p class="eyebrow">Metro Vancouver</p>
-        <h1 class="display">About {brand.name}</h1>
+        <h1 class="display">About {brand.name} in Metro Vancouver</h1>
         <p>
-          We are a 24/7 water damage restoration crew in Metro Vancouver. Burst pipe, flooded basement, sewage backup,
-          or a storm through a window well — a person answers the phone, a van leaves, and we extract, dry to a
-          documented target, and rebuild.
+          {brand.name} assesses water damage, extracts standing water and plans drying and repairs in Metro Vancouver.
+          Burst pipes, flooded basements, sewage backups and storm water each need a different first response.
         </p>
         <p>
-          Who picks up at 3am is someone who can dispatch, not a voicemail. Two crews sit on call. The worst-case
-          response in Vancouver, Burnaby, New Westminster, North Vancouver, West Vancouver, and Richmond is sixty
-          minutes. Outer municipalities are slower on purpose — we print the minutes rather than invent them.
+          Call {vancouver.phoneDisplay} to discuss a loss. Coverage and planning targets are listed on the
+          <a href={`${vancouver.path}/areas/`}>service areas</a> page. Ask for current staffing and arrival information
+          when you call.
         </p>
         <p>
-          The job is the file. Photographs, moisture readings, a daily drying log, and a written rebuild scope once
-          every marked point meets target. Equipment is capped at five days. Rates are on the site, not quoted after
-          the fans are running. The same crew that opened the wall hangs the board.
+          Documentation can include photographs, moisture readings and a written repair scope after drying. Rates are
+          on the <a href={`${vancouver.path}/pricing/`}>pricing page</a>.
         </p>
         <p>
-          Work follows IICRC S500. The crew is covered under WorkSafeBC. We carry commercial liability and pollution
-          cover on the trucks. Licence numbers sit on the invoice and on the van — ask for them when we arrive.
+          Ask for insurance, licensing and certification documents when you hire. Those details should be confirmed
+          before work starts.
         </p>
         <p>
           Call <a href={`tel:${vancouver.phoneTel}`}>{vancouver.phoneDisplay}</a>. Office: {vancouver.addressLine}.

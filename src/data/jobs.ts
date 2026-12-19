@@ -2,6 +2,8 @@ export const jobs = [
   {
     slug: "kitsilano-supply-line",
     title: "Kitsilano supply line",
+    h1: "Kitsilano supply-line water damage",
+    seoTitle: "Kitsilano Supply Line Restoration | Calder",
     areaSlug: "vancouver",
     serviceSlug: "burst-pipe",
     type: "residential" as const,
@@ -16,7 +18,7 @@ export const jobs = [
     dryBy: "Day 4",
     summary:
       "A potable line failed in an upstairs bath. Water followed the joists into the living room below. Extraction the same night. Log closed on day 4 when every marked point met target.",
-    meta: "Kitsilano supply-line loss: same-night extraction, cavities two rooms over, log closed on day 4. Call (604) 968-5835.",
+    meta: "Read an illustrative Kitsilano townhouse water-loss example, including assessment, drying notes and a repair scope.",
     narrative: [
       "The loss was a supply line, not groundwater. Category 1 on arrival. We shut the valve, extracted standing water, and opened a small inspection hole in the ceiling below — the cavity was wet two rooms from the bath.",
       "Equipment: six air movers and two dehumidifiers. Readings logged daily at marked points. Surfaces looked dry on day 2. Cavities were not. Equipment stayed.",
@@ -33,6 +35,9 @@ export const jobs = [
   {
     slug: "burnaby-townhouse",
     title: "Burnaby stack leak",
+    h1: "Burnaby strata stack leak",
+    seoTitle: "Burnaby Strata Stack Leak Restoration | Calder",
+    meta: "Explore an illustrative Burnaby multi-unit water-loss example, from access coordination to drying notes and repair scope.",
     areaSlug: "burnaby",
     serviceSlug: "water-extraction",
     type: "multi-unit" as const,
@@ -61,6 +66,8 @@ export const jobs = [
   {
     slug: "richmond-commercial",
     title: "Richmond ground floor",
+    h1: "Richmond commercial water damage",
+    seoTitle: "Richmond Commercial Water Damage | Calder",
     areaSlug: "richmond",
     serviceSlug: "basement-flooding",
     type: "commercial" as const,
@@ -75,7 +82,7 @@ export const jobs = [
     dryBy: "Day 5",
     summary:
       "A failed sump put groundwater across a Richmond slab overnight. After-hours extraction so the space could trade. Rebuild of damaged millwork quoted after the log.",
-    meta: "Richmond slab seepage: overnight extraction after a failed sump so the shop could trade. Call (604) 968-5835.",
+    meta: "Read an illustrative Richmond retail water-loss example, including after-hours extraction, drying assessment and repair scope.",
     narrative: [
       "Downtime was the cost. We worked the night. Water category was not a clean supply line. Selective contents came out. Stock that could be saved went to climate storage.",
       "Slab-on-grade drying is slower than a framed basement. We said so on hour one. Equipment cap still five days unless they approved an extension.",
@@ -90,6 +97,9 @@ export const jobs = [
   {
     slug: "north-van-creek",
     title: "North Vancouver crawl space",
+    h1: "North Vancouver crawl space water damage",
+    seoTitle: "North Vancouver Crawl Space Water Damage | Calder",
+    meta: "Explore an illustrative North Vancouver crawl-space water-loss example and the assessment and drying steps described.",
     areaSlug: "north-vancouver",
     serviceSlug: "storm-damage",
     type: "residential" as const,

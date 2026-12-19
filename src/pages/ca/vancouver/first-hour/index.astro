@@ -8,8 +8,8 @@ const path = `${vancouver.path}/first-hour/`;
 ---
 
 <MarketLayout
-  title={`What To Do First | Metro Vancouver | ${brand.shortName}`}
-  description="First-hour instructions for burst pipes, flooded basements, ceiling leaks, sewage, and appliance floods in Metro Vancouver."
+  title={`Water Damage First Steps Metro Vancouver | ${brand.shortName}`}
+  description="Find initial safety steps for a burst pipe, flooded basement, ceiling leak or sewage backup in Metro Vancouver."
   path={path}
 >
   <main id="main">
@@ -25,13 +25,17 @@ const path = `${vancouver.path}/first-hour/`;
     <section class="hero">
       <div class="wrap">
         <p class="eyebrow">Read under stress</p>
-        <h1 class="display">What to do first</h1>
-        <p class="lede">Three instructions. Then the phone. These pages are useful even if you never call.</p>
+        <h1 class="display">What to do first after water damage</h1>
+        <p class="lede">
+          If anyone is in immediate danger, leave and contact emergency services. Keep clear of electrical hazards and
+          contaminated water. Then choose the situation that matches what happened.
+        </p>
+        <p><a href={`${vancouver.path}/emergency/`}>Emergency water damage help →</a></p>
         <div class="tiles tiles--five">
           {
             firstHourPages.map((p) => (
               <a class="tile" href={`${path}${p.slug}/`}>
-                <div class="tile__label">{p.title}</div>
+                <div class="tile__label">{p.h1}</div>
               </a>
             ))
           }

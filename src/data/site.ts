@@ -63,6 +63,26 @@ export const newYork = {
 
 export const SITE_ORIGIN = brand.origin;
 
+export const vancouverBusinessId = `${SITE_ORIGIN}${vancouver.path}/#business`;
+
+export const vancouverBusiness = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": vancouverBusinessId,
+  name: brand.name,
+  url: `${SITE_ORIGIN}${vancouver.path}/`,
+  telephone: vancouver.phoneTel,
+  areaServed: { "@type": "AdministrativeArea", name: "Metro Vancouver" },
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: vancouver.streetAddress,
+    addressLocality: "Vancouver",
+    addressRegion: "BC",
+    postalCode: vancouver.postalCode,
+    addressCountry: "CA",
+  },
+} as const;
+
 export type Market = typeof vancouver;
 
 export function marketUrl(path = "") {

@@ -31,7 +31,7 @@ export const reviews = [
 
 export const processSteps = [
   { n: "01", title: "Answer", text: "A person picks up." },
-  { n: "02", title: "Stop", text: "Shut the source." },
+  { n: "02", title: "Stop", text: "Isolate the source if it is safe." },
   { n: "03", title: "Extract", text: "Pull the water." },
   { n: "04", title: "Dry", text: "Run to target." },
   { n: "05", title: "Verify", text: "Close the log." },
@@ -39,9 +39,9 @@ export const processSteps = [
 ] as const;
 
 export const emergencySteps = [
-  "Shut the main valve",
-  "Kill power to wet areas",
-  "Keep people and pets out",
-  "Photograph everything",
-  "Do not touch sewage",
+  "If anyone is in immediate danger, leave and contact emergency services.",
+  "Keep people and pets away from standing water, sewage, and wet electrical equipment.",
+  "Stop the water source only if you can do so safely from a dry location.",
+  "Do not enter standing water or work under a sagging ceiling.",
+  "Photograph damage from a safe place, then call for an assessment.",
 ] as const;

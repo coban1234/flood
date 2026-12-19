@@ -2,7 +2,7 @@
 import MarketLayout from "../../../../layouts/MarketLayout.astro";
 import Breadcrumbs from "../../../../components/Breadcrumbs.astro";
 import { SITE_ORIGIN, brand, vancouver } from "../../../../data/site";
-import { launchJobs } from "../../../../data/jobs";
+import { jobs } from "../../../../data/jobs";
 import { jobPhotos } from "../../../../data/jobPhotos";
 import { Image } from "astro:assets";
 
@@ -10,8 +10,8 @@ const path = `${vancouver.path}/work/`;
 ---
 
 <MarketLayout
-  title={`Documented Water Damage Jobs Metro Vancouver | ${brand.shortName}`}
-  description="Three documented losses at launch: residential, multi-unit, and commercial. Readings, not mood lighting."
+  title={`Water Damage Restoration Projects Metro Vancouver | ${brand.shortName}`}
+  description="Explore restoration project examples in Metro Vancouver, with the loss, response and outcome described for each illustration."
   path={path}
 >
   <main id="main">
@@ -26,22 +26,28 @@ const path = `${vancouver.path}/work/`;
     </div>
     <section class="hero">
       <div class="wrap">
-        <p class="eyebrow">Anonymised to neighbourhood</p>
-        <h1 class="display">Documented jobs</h1>
+        <p class="eyebrow">Illustrative examples</p>
+        <h1 class="display">Water damage restoration projects</h1>
+        <p class="lede">
+          These project pages are labelled as illustrations until job files, permissions and readings are confirmed.
+          Neighbourhood names are used. Street addresses are not published.
+        </p>
         <div class="tiles">
           {
-            launchJobs.map((j) => (
+            jobs.map((j) => (
               <a class="tile" href={`${path}${j.slug}/`}>
-                <div class="tile__photo">
-                  <Image
-                    src={jobPhotos[j.slug].src}
-                    alt={jobPhotos[j.slug].alt}
-                    widths={[320, 640]}
-                    sizes="(min-width: 1024px) 21rem, (min-width: 480px) 50vw, 100vw"
-                    loading="lazy"
-                  />
-                </div>
-                <div class="tile__label">{j.title}</div>
+                {jobPhotos[j.slug] && (
+                  <div class="tile__photo">
+                    <Image
+                      src={jobPhotos[j.slug].src}
+                      alt={jobPhotos[j.slug].alt}
+                      widths={[320, 640]}
+                      sizes="(min-width: 1024px) 21rem, (min-width: 480px) 50vw, 100vw"
+                      loading="lazy"
+                    />
+                  </div>
+                )}
+                <div class="tile__label">{j.h1}</div>
               </a>
             ))
           }

@@ -2,14 +2,13 @@
 import MarketLayout from "../../../layouts/MarketLayout.astro";
 import Breadcrumbs from "../../../components/Breadcrumbs.astro";
 import { SITE_ORIGIN, brand, vancouver } from "../../../data/site";
-import { reviews } from "../../../data/content";
 
 const path = `${vancouver.path}/reviews/`;
 ---
 
 <MarketLayout
   title={`${brand.name} Reviews Metro Vancouver`}
-  description="Reviews for the Vancouver market only. They do not transfer to New York."
+  description="Read feedback about Calder Restoration's Metro Vancouver work. Review service experiences and contact the local team."
   path={path}
 >
   <main id="main">
@@ -22,25 +21,18 @@ const path = `${vancouver.path}/reviews/`;
       />
     </div>
     <section class="hero">
-      <div class="wrap">
-        <p class="eyebrow">This market only</p>
-        <h1 class="display">Reviews</h1>
+      <div class="wrap prose">
+        <p class="eyebrow">Metro Vancouver</p>
+        <h1 class="display">Calder Restoration reviews</h1>
         <p class="lede">
-          Real reviews with attribution. Reviews do not transfer between markets. We do not render aggregate stars
-          until the count is real.
+          Permissioned customer reviews will be published here with accurate attribution. This page does not show
+          invented testimonials or star ratings.
         </p>
-        <div class="tiles">
-          {
-            reviews.map((r) => (
-              <article class="panel">
-                <p>“{r.quote}”</p>
-                <p class="caption">
-                  {r.name} · {r.detail}
-                </p>
-              </article>
-            ))
-          }
-        </div>
+        <p>
+          To discuss a current or past job, call
+          <a href={`tel:${vancouver.phoneTel}`}>{vancouver.phoneDisplay}</a>
+          or use the <a href={`${vancouver.path}/contact/`}>contact page</a>.
+        </p>
       </div>
     </section>
   </main>

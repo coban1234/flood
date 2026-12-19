@@ -9,8 +9,8 @@ const path = `${vancouver.path}/areas/`;
 ---
 
 <MarketLayout
-  title={`Water Damage Restoration Areas Metro Vancouver | ${brand.shortName}`}
-  description={`Service areas across Metro Vancouver and the Fraser Valley. Tiered response times. Call ${vancouver.phoneDisplay}.`}
+  title={`Water Damage Service Areas Metro Vancouver | ${brand.shortName}`}
+  description="Check Calder Restoration's Metro Vancouver service areas and contact details. Review coverage and response information for your municipality."
   path={path}
 >
   <main id="main">
@@ -25,19 +25,17 @@ const path = `${vancouver.path}/areas/`;
     </div>
     <section class="hero">
       <div class="wrap">
-        <p class="eyebrow">Tier 1 at launch</p>
-        <h1 class="display">Service areas</h1>
+        <p class="eyebrow">Metro Vancouver</p>
+        <h1 class="display">Metro Vancouver service areas</h1>
         <p class="lede">
-          Six core municipalities have full pages. Outer tiers are listed with honest minutes. We do not publish a thin
-          page to look bigger.
+          Six municipalities have local pages. Other communities are listed as coverage until distinct local information
+          is available. Response times are planning targets.
         </p>
         <div class="tiles">
           {
             builtAreas.map((a) => (
               <a class="tile" href={`${path}${a.slug}/`}>
-                <div class="tile__label">
-                  {a.name} · {a.minutes} min
-                </div>
+                <div class="tile__label">Water damage restoration in {a.name}</div>
               </a>
             ))
           }

@@ -7,6 +7,7 @@ export type Area = {
   minutes: number;
   built: boolean;
   local: string[];
+  meta?: string;
   jobSlug?: string;
 };
 
@@ -18,12 +19,10 @@ export const areas: Area[] = [
     minutes: 60,
     built: true,
     jobSlug: "kitsilano-supply-line",
+    meta: "Explore water damage restoration in Vancouver for houses, suites and strata properties. Learn about extraction, drying and repair options.",
     local: [
-      "Vancouver's water losses split along the building stock, not a single flood story. West Side character homes and Kitsilano infill still carry original supply lines, galvanised leftovers, and bathrooms stacked over living rooms. When a line fails at night, water does not stay in the room that leaked. It follows joists into the suite below and the wall cavity two rooms over.",
-      "East Vancouver and the Drive mix 1920s–50s houses with secondary suites. Those suites sit below grade or at garden level, which is where a washing-machine line or a failed PRV shows up first. Parkades under 1970s–90s low-rise concrete are a different job: slab, drains, and vehicle access for a truck-mount. We say which one you have on arrival rather than pretending every Vancouver flood is a finished basement.",
-      "Downtown and the West End are vertical. A stack leak on one floor is a three-unit night. Access is the elevator, the parkade gate, and whoever has keys. Strata corporations here are used to after-hours vendors; they still need a named person, a drying log, and a file the adjuster can read. Response for Vancouver itself is Tier 1: 60 minutes worst case from dispatch, not a slogan.",
-      "Atmospheric rivers load the same housing twice — roof and window leaks into cavities, and overland water into below-grade suites. King tides matter less in Vancouver proper than in Richmond, but False Creek and some shoreline parkades still take seepage. We classify the water on site. Rain in a ceiling is not river water in a parkade.",
-      "What we do not do is decorate the page with a stock living room. The photograph that belongs here is a real Vancouver job: crew, equipment, a neighbourhood, a reading. Until that frame is shot and released, this slot stays a labelled caption. The rates on this page are the Metro Vancouver card. A job in Kitsilano is priced the same as one in Burnaby. What changes is the drive.",
+      "Water damage can spread between suites and into wall or floor cavities. For Vancouver homes and strata buildings, we assess affected areas and plan extraction and drying around access and safety. Call to discuss your situation.",
+      "Houses, secondary suites and low-rise strata can present different access and drying problems. The source and the materials decide the plan.",
     ],
   },
   {
@@ -33,12 +32,10 @@ export const areas: Area[] = [
     minutes: 60,
     built: true,
     jobSlug: "burnaby-townhouse",
+    meta: "Find water damage restoration services for Burnaby homes and strata buildings. Explore assessment, extraction and drying options.",
     local: [
-      "Burnaby's restoration volume lives in 1970s–80s low-rise strata: wood-frame, three storeys, parkade below, stacked plumbing. A washing-machine standpipe or a tub overflow on the third floor is a corridor job by morning. The building stock is old enough that supply lines and waste stacks fail as a class, not as one-off accidents.",
-      "Metrotown towers and the newer Brentwood stock fail differently — high-rise risers, parkade membranes, and access controlled by a concierge. We still need the same three things: a shutoff we are allowed to use, a drying plan that includes cavities, and a log the board can put in the depreciation report conversation. We are not legal counsel. We are the crew that was in the wall.",
-      "North Burnaby hillside and South Slope houses add crawl spaces and original lines. Freeze is milder than the Interior, but unheated garages and poorly insulated rim joists still split. Groundwater shows up more in some pockets than others; we do not guess from a map. We look at where it entered.",
-      "Burnaby is Tier 1. Worst-case response is 60 minutes. The documented job we attach to this page is a townhouse supply-line loss with a closed drying log — neighbourhood, not a street address. Rates do not change because the job is in Burnaby. Equipment still caps at five days without written approval.",
-      "Local searchers often type cost next to the city name. That is why the full rate card sits on this page rather than behind a link. If a line item is not on the card, it will not be on the invoice.",
+      "Burnaby homes and strata buildings can involve stacked plumbing, shared access and more than one affected unit. Assessment starts with the source, the wet materials and who can authorise entry.",
+      "An illustrative Burnaby stack-leak example is linked below. Rates for Metro Vancouver are on the pricing page.",
     ],
   },
   {
@@ -48,12 +45,10 @@ export const areas: Area[] = [
     minutes: 60,
     built: true,
     jobSlug: "burnaby-townhouse",
+    meta: "Find water damage restoration information for New Westminster properties, including extraction, drying and repair options.",
     local: [
-      "New Westminster sits on a slope to the river. Older houses, converted suites, and brick walk-ups mean water travels downhill through the building, not only through the floor. A burst on the uphill side of a character home often presents as a basement problem that started two rooms away.",
-      "The city's mix of heritage and 1960s–80s apartments is hard on stacks. Cast iron and aging poly-b in some vintage of renovations still appear. We do not diagnose pipe type from the sidewalk. We shut the water, extract, and tell you what we found in the cavity.",
-      "River-adjacent and Queensborough pockets have a water-table story closer to Richmond than to the North Shore. Sump dependency and overland flow during atmospheric rivers are real. Category of water is decided on site — a clean supply line and a silted crawl space are not the same job.",
-      "Access on steep streets and tight parking is an operational fact, not a surcharge. There is no area upcharge on the published card. New Westminster is Tier 1, 60 minutes worst case.",
-      "Strata and rental suites are common. Photograph, keep people out of standing water, and call. We will coordinate with the building if you are not the one with keys. The rate card below is the Metro Vancouver card in full.",
+      "New Westminster properties include houses, suites and apartment buildings. Water can travel through a sloped building as well as across a floor. Assessment looks at where it entered and which materials are wet.",
+      "If you do not have keys, the building contact may need to coordinate access. Rates are on the Metro Vancouver pricing page.",
     ],
   },
   {
@@ -63,12 +58,10 @@ export const areas: Area[] = [
     minutes: 60,
     built: true,
     jobSlug: "north-van-creek",
+    meta: "Explore water damage restoration in North Vancouver, from initial assessment to drying and repairs. See local coverage information.",
     local: [
-      "The North Shore fails on creeks, hillside runoff, and houses built into the slope. A soaker storm does not have to overtop a bank to put water through a below-grade wall. Perimeter drains clog. Crawl spaces take the first hit. The living room above can look dry while the rim joist is not.",
-      "District and City of North Vancouver both sit in Tier 1. Creek-adjacent streets and some 1950s–70s split-levels are the repeat customers of atmospheric rivers. We extract and dry. Creek remediation and retaining walls are rebuild, quoted after, if they are in scope at all.",
-      "Lonsdale corridors add concrete low-rise and newer towers. Stack leaks and parkade seepage look like Vancouver's, with hillside access and winter parking as the local flavour. High-rise residents should not hunt a domestic riser. Call the building, then call us.",
-      "Wood-frame homes with original supply lines still burst. Unheated crawl spaces on the slope are a freeze path even when the city itself is mild. We treat those as Category 1 until time or contamination says otherwise.",
-      "Response is 60 minutes worst case. The job photograph for this page is a North Shore crawl-space extraction with a dated readout. Rates are the same card as downtown Vancouver. Drive time is in the labour, not a fuel line.",
+      "North Vancouver losses can involve crawl spaces, below-grade rooms and hillside runoff. The living space above can look dry while a lower area is wet.",
+      "An illustrative crawl-space example is linked below. Drainage or retaining-wall work is not assumed as part of emergency drying.",
     ],
   },
   {
@@ -78,12 +71,10 @@ export const areas: Area[] = [
     minutes: 60,
     built: true,
     jobSlug: "north-van-creek",
+    meta: "Find water damage restoration services in West Vancouver. Review the response process, service options and how to contact Calder Restoration.",
     local: [
-      "West Vancouver's losses are high-value houses on slopes, guest suites below grade, and mechanical rooms that sit under living space. A failed water heater or a supply line in a crawl space can run for hours before anyone is home. The ticket is larger because the finishes are. The physics are the same.",
-      "Access can mean steep drives, gates, and long hoses. We still do not add a fuel surcharge. Equipment still caps at five days. Rebuild of millwork and stone is a written scope after the log closes, not a guess from this card.",
-      "Creek and runoff exposure is shared with the District of North Vancouver. Some properties sit close enough to drainage courses that a storm presents as groundwater. We classify water and photograph before we pull finishes.",
-      "This is Tier 1: 60 minutes worst case. Overnight labour is published because someone has to be awake on the North Shore at 3am, insured and equipped. We would rather charge that honestly than staff a cheap night we cannot cover.",
-      "If you are a property manager for several houses, use the buildings contact path. The 24/7 line is still the right number when water is moving.",
+      "West Vancouver properties can include hillside houses, below-grade rooms and mechanical spaces under living areas. Access, the water source and the affected materials shape the assessment.",
+      "Call to discuss coverage and the next step. Published Metro Vancouver rates are on the pricing page.",
     ],
   },
   {
@@ -93,12 +84,10 @@ export const areas: Area[] = [
     minutes: 60,
     built: true,
     jobSlug: "richmond-commercial",
+    meta: "Explore water damage restoration in Richmond, including extraction and drying for affected properties. See local response information and contact details.",
     local: [
-      "Richmond is a water-table market. The city sits on islands in the Fraser delta. King tides, poor lot drainage, and failed sump pumps put water into crawl spaces and ground-floor slabs even when the river is not in the news. That is not the same loss as a burst pipe on the second floor, and the drying plan is not the same.",
-      "A large share of the housing is 1970s–2000s wood-frame with basement-less slabs or shallow crawl spaces. Water under a slab is a different extraction problem than a Kitsilano basement. We will tell you what we can pull and what needs injected drying or selective demolition.",
-      "Steveston, the West Cambie towers, and industrial East Richmond add parkades, loading docks, and commercial interruption. Downtime is the real cost for a shop. We work after hours. Overnight rates are on the card for that reason.",
-      "Agricultural edge and some East Richmond lots have drainage stories closer to Delta. We do not pretend a single Richmond paragraph covers every block. The 400 words here are about the stock we actually dry: delta water table, king tides, sump dependency, and slab-on-grade living space.",
-      "Richmond is Tier 1, 60 minutes worst case. The documented commercial loss attached to this page is a ground-floor extraction with equipment in place overnight. The rate card is the Metro Vancouver card. No area premium.",
+      "Water on a ground floor or in a crawl space can come from several sources. We assess the source and affected materials before recommending extraction and drying. For commercial properties, tell us about access and operating hours when you call.",
+      "This page is about building restoration after water enters a property. It is not a civil dewatering service. An illustrative Richmond commercial example is linked below.",
     ],
   },
   { slug: "surrey", name: "Surrey", tier: 2, minutes: 90, built: false, local: [] },

@@ -7,7 +7,7 @@ import Faq from "../../../../components/Faq.astro";
 import DryLog from "../../../../components/DryLog.astro";
 import DamageClock from "../../../../components/DamageClock.astro";
 import DropletTrace from "../../../../components/DropletTrace.astro";
-import { SITE_ORIGIN, brand, vancouver } from "../../../../data/site";
+import { SITE_ORIGIN, brand, vancouver, vancouverBusinessId } from "../../../../data/site";
 import { services, getService } from "../../../../data/services";
 import { launchJobs } from "../../../../data/jobs";
 import { homeRatePreview } from "../../../../data/rates";
@@ -34,15 +34,15 @@ const jsonLd = [
     "@context": "https://schema.org",
     "@type": "Service",
     name: service.name,
-    provider: { "@type": "LocalBusiness", name: brand.name, telephone: vancouver.phoneTel },
+    provider: { "@id": vancouverBusinessId },
     areaServed: "Metro Vancouver",
   },
 ];
 ---
 
 <MarketLayout
-  title={"pageTitle" in service ? service.pageTitle : `${service.keyword} | ${brand.name}`}
-  description={"meta" in service ? service.meta : `${service.name} in Metro Vancouver. ${service.intro} Call ${vancouver.phoneDisplay}.`}
+  title={service.seoTitle}
+  description={service.meta}
   path={path}
   jsonLd={jsonLd}
 >
@@ -60,7 +60,7 @@ const jsonLd = [
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <p class="eyebrow">Metro Vancouver · 24/7</p>
+          <p class="eyebrow">Metro Vancouver</p>
           <h1 class="display">{service.h1}</h1>
           <p class="lede">{service.intro}</p>
           <div class="actions">
@@ -134,7 +134,7 @@ const jsonLd = [
 
     <section class="section">
       <div class="wrap">
-        <h2 class="display">A documented job</h2>
+        <h2 class="display">Illustrative project example</h2>
         <a class="job-card" href={`${vancouver.path}/work/${job.slug}/`}>
           {
             jobPhoto && (
@@ -151,7 +151,8 @@ const jsonLd = [
           }
           <div class="job-card__body">
             <p class="eyebrow">{job.property}</p>
-            <p class="display">{job.title}</p>
+            <p class="display">{job.h1}</p>
+            <p class="caption">Illustrative example</p>
             <p>{job.summary}</p>
             <span class="job-card__more">Read the job →</span>
           </div>

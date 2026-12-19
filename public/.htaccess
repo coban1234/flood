@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# One canonical host: www -> non-www, keep path and query.
+RewriteCond %{HTTP_HOST} ^www\.calderrestoration\.com$ [NC]
+RewriteRule ^ https://calderrestoration.com%{REQUEST_URI} [R=301,L]
+
+# HTTP -> HTTPS when the request is not already HTTPS.
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^ https://calderrestoration.com%{REQUEST_URI} [R=301,L]

@@ -68,7 +68,7 @@ export const dryingDays = [
 ] as const;
 
 export const day2Note =
-  "Surfaces read dry days before cavities do. Stopping here is where callbacks, odour, and mould come from.";
+  "Surfaces can read dry before cavities do. Drying time depends on materials, moisture, access and conditions.";
 
 export const shutoffTypes = [
   {

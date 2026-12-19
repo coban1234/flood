@@ -11,7 +11,6 @@ export const urls = [
   "/guides/",
   `${vancouver.path}/`,
   `${vancouver.path}/emergency/`,
-  `${vancouver.path}/tell/`,
   `${vancouver.path}/services/`,
   ...services.map((s) => `${vancouver.path}/services/${s.slug}/`),
   `${vancouver.path}/buildings/`,
@@ -42,7 +41,6 @@ ${paths
   .map(
     (u) => `  <url>
     <loc>${SITE_ORIGIN}${u}</loc>
-    <changefreq>weekly</changefreq>
   </url>`,
   )
   .join("\n")}

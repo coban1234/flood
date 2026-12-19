@@ -1,45 +1,18 @@
 ---
-import { clockBands } from "../data/mechanics";
 ---
 
 <section class="section" aria-labelledby="clock-h">
-  <div class="wrap">
-    <p class="eyebrow">How long has it been wet?</p>
-    <h2 id="clock-h" class="display">The damage clock</h2>
-    {/* Claims below are IICRC S500-shaped and still need technician sign-off before launch. */}
+  <div class="wrap prose">
+    <p class="eyebrow">After a leak</p>
+    <h2 id="clock-h" class="display">Risk changes with the source and the building</h2>
     <p class="lede">
-      These bands are what water does to a building as the hours pass, shaped by IICRC S500 guidance
-      and the jobs we run. Not a countdown — the hour a given material turns depends on how much
-      water there was, how warm the room is, and what the water was carrying. Use it to work out
-      which job you have, then call whichever band you are in.
+      Water can spread into floors and wall cavities after a leak. The source, materials and conditions affect the
+      response. Keep clear of electrical or contaminated areas and arrange an assessment as soon as it is safe.
     </p>
-    <div class="clock">
-      {
-        clockBands.map((b) => (
-          <article class="panel" id={`clock-${b.id}`}>
-            <p class="eyebrow">{b.range}</p>
-            <h3>{b.label}</h3>
-            <p>{b.body}</p>
-            {b.salvageable.length > 0 && (
-              <p>
-                <strong>Still salvageable:</strong> {b.salvageable.join(" · ")}
-              </p>
-            )}
-            {b.risk.length > 0 && (
-              <p>
-                <strong>At risk:</strong> {b.risk.join(" · ")}
-              </p>
-            )}
-            {b.lost.length > 0 && (
-              <p>
-                <strong>Typically lost:</strong> {b.lost.join(" · ")}
-              </p>
-            )}
-            <p>Water category: {b.category}</p>
-            <p>{b.close}</p>
-          </article>
-        ))
-      }
-    </div>
+    <p>
+      Category is about contamination, not a countdown. A clean supply line and sewage backup are different jobs.
+      Temperature, how long materials stay wet, and what the water carried all change what can be dried and what has
+      to come out.
+    </p>
   </div>
 </section>

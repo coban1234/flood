@@ -1,6 +1,6 @@
 ---
 import Base from "../../../layouts/Base.astro";
-import { SITE_ORIGIN, brand, vancouver } from "../../../data/site";
+import { SITE_ORIGIN, brand, vancouver, vancouverBusiness } from "../../../data/site";
 import { areas } from "../../../data/areas";
 import { emergencySteps } from "../../../data/content";
 import { Image } from "astro:assets";
@@ -11,44 +11,26 @@ const canonical = `${SITE_ORIGIN}${path}`;
 ---
 
 <Base
-  title={`Emergency Water Damage Metro Vancouver — Call 24/7 | ${brand.shortName}`}
-  description={`Emergency water damage in Metro Vancouver. Call ${vancouver.phoneDisplay}. 24/7 live answer.`}
+  title={`Emergency Water Damage Metro Vancouver | ${brand.shortName}`}
+  description={`Need urgent water damage help in Metro Vancouver? Call ${brand.name} at ${vancouver.phoneDisplay}. Find safe steps to take before the crew arrives.`}
   canonical={canonical}
   lang="en-CA"
   systemFonts={true}
-  alternates={[
-    { lang: "en-CA", href: canonical },
-    { lang: "x-default", href: `${SITE_ORIGIN}/` },
-  ]}
-  jsonLd={[
-    {
-      "@context": "https://schema.org",
-      "@type": ["LocalBusiness", "EmergencyService"],
-      name: brand.name,
-      telephone: vancouver.phoneTel,
-      url: canonical,
-      areaServed: "Metro Vancouver",
-      openingHours: "Mo-Su 00:00-23:59",
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: vancouver.streetAddress,
-        addressLocality: "Vancouver",
-        addressRegion: "BC",
-        postalCode: vancouver.postalCode,
-        addressCountry: "CA",
-      },
-    },
-  ]}
+  jsonLd={[vancouverBusiness]}
 >
   <main id="main" class="emergency">
     <div class="wrap" style="padding:2rem 0 3rem;max-width:40rem">
-      <p class="eyebrow" style="color:#35c3d6">24/7 · Metro Vancouver</p>
-      <h1 class="display" style="color:#f4f1ea">Call now. We're awake.</h1>
+      <p class="eyebrow" style="color:#35c3d6">Metro Vancouver</p>
+      <h1 class="display" style="color:#f4f1ea">Emergency water damage restoration in Metro Vancouver</h1>
+      <p>
+        If water is entering your property, keep people away from electrical hazards and contaminated water. If it is
+        safe to do so, stop the water source. Call {vancouver.phoneDisplay} to discuss an urgent restoration assessment.
+      </p>
       <a class="btn btn--call" href={`tel:${vancouver.phoneTel}`} data-event="call_tap" style="width:100%;margin:1rem 0">
         Call {vancouver.phoneDisplay}
       </a>
-      <p><a href={`${vancouver.path}/areas/`} style="color:#f4f1ea">24/7 · response by area ▸</a></p>
-      <h2 style="margin-top:2rem;font-size:1rem;letter-spacing:0.12em;text-transform:uppercase">Before we arrive</h2>
+      <p><a href={`${vancouver.path}/pricing/`} style="color:#f4f1ea">See published rates ▸</a></p>
+      <h2 style="margin-top:2rem;font-size:1rem;letter-spacing:0.12em;text-transform:uppercase">Before anyone arrives</h2>
       <ol class="list-plain">
         {
           emergencySteps.map((s, i) => (
@@ -62,21 +44,23 @@ const canonical = `${SITE_ORIGIN}${path}`;
       <figure class="emergency__figure">
         <Image
           src={crewArrival}
-          alt={`Two ${brand.shortName} technicians unloading an extractor and an air mover from the van outside a Metro Vancouver house at night.`}
+          alt={`Technicians unloading restoration equipment from a van. Illustrative photograph.`}
           widths={[640, 960]}
           sizes="(min-width: 40rem) 40rem, 100vw"
           quality={45}
           loading="lazy"
           decoding="async"
         />
-        <figcaption class="caption">A crew on the road. Metro Vancouver, 24/7.</figcaption>
+        <figcaption class="caption">Illustrative photograph. Metro Vancouver.</figcaption>
       </figure>
       <h2 style="margin-top:2rem;font-size:1rem;letter-spacing:0.12em;text-transform:uppercase">Coverage</h2>
+      <p>Response times below are planning targets, not an arrival guarantee.</p>
       <ul class="list-plain">
         {
           areas.map((a) => (
             <li style="padding:0.35rem 0;border-bottom:1px solid rgb(255 255 255 / 0.12)">
-              {a.name} · Tier {a.tier} · {a.minutes} min
+              {a.built ? <a href={`${vancouver.path}/areas/${a.slug}/`} style="color:#f4f1ea">{a.name}</a> : a.name}
+              {" · "}Tier {a.tier} · {a.minutes} min target
             </li>
           ))
         }

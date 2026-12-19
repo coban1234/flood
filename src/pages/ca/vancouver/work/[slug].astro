@@ -17,8 +17,8 @@ const path = `${vancouver.path}/work/${job.slug}/`;
 ---
 
 <MarketLayout
-  title={`${job.title} | Metro Vancouver | ${brand.shortName}`}
-  description={"meta" in job ? job.meta : job.summary}
+  title={job.seoTitle}
+  description={job.meta}
   path={path}
   jsonLd={[
     {
@@ -55,9 +55,10 @@ const path = `${vancouver.path}/work/${job.slug}/`;
             />
           )
         }
-        <p class="eyebrow" style="margin-top:1.5rem">{job.type}</p>
-        <h1 class="display">{job.title}</h1>
+        <p class="eyebrow" style="margin-top:1.5rem">Illustrative example · {job.type}</p>
+        <h1 class="display">{job.h1}</h1>
         <p class="lede">{job.summary}</p>
+        <p>Readings and times on this page are illustrative until the job file is confirmed.</p>
         <table class="rate-table">
           <tbody>
             <tr><th scope="row">Loss</th><td>{job.loss}</td></tr>
@@ -79,7 +80,7 @@ const path = `${vancouver.path}/work/${job.slug}/`;
     </section>
     <section class="section section--tint">
       <div class="wrap">
-        <h2 class="display">Moisture readout</h2>
+        <h2 class="display">Illustrative moisture readout</h2>
         <div class="dry-log">
           {
             job.readings.map((r) => (

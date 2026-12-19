@@ -7,7 +7,7 @@ import { guides } from "../../data/guides";
 
 <MarketLayout
   title={`Water Damage Guides | ${brand.name}`}
-  description="Shared guides: drying time, categories, claims, hardwood, logs, mould, how water moves, questions to ask."
+  description="Explore practical guides to water damage, drying, mould and insurance decisions."
   path="/guides/"
 >
   <main id="main">
@@ -21,14 +21,18 @@ import { guides } from "../../data/guides";
     </div>
     <section class="hero">
       <div class="wrap">
-        <p class="eyebrow">Shared across markets</p>
-        <h1 class="display">Guides</h1>
+        <p class="eyebrow">Guides</p>
+        <h1 class="display">Water damage guides</h1>
+        <p class="lede">Practical notes on drying, contamination, insurance questions and hiring. Metro Vancouver service pages are linked from each guide.</p>
         <div class="stack">
           {
             guides.map((g) => (
-              <p>
-                <a href={`/guides/${g.slug}/`}>{g.title}</a>
-              </p>
+              <article>
+                <h2 class="display" style="font-size:1.25rem">
+                  <a href={`/guides/${g.slug}/`}>{g.title}</a>
+                </h2>
+                <p>{g.dek}</p>
+              </article>
             ))
           }
         </div>

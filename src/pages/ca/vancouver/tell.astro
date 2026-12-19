@@ -8,9 +8,10 @@ const path = `${vancouver.path}/tell/`;
 ---
 
 <MarketLayout
-  title={`Tell us what happened | Metro Vancouver | ${brand.shortName}`}
-  description={`Four taps. Situation-specific instructions while you wait. Call ${vancouver.phoneDisplay}.`}
+  title={`Water Damage Help Metro Vancouver | ${brand.shortName}`}
+  description={`Choose what happened to find initial safety information for a water leak or flood in Metro Vancouver. Call ${vancouver.phoneDisplay} for urgent help.`}
   path={path}
+  noindex={true}
 >
   <main id="main">
     <div class="wrap">
@@ -25,13 +26,13 @@ const path = `${vancouver.path}/tell/`;
     <section class="hero">
       <div class="wrap" style="max-width:40rem">
         <p class="eyebrow">1 / 4 · What happened?</p>
-        <h1 class="display">Tell us what happened</h1>
-        <p class="lede">Four taps, no typing. Instructions first. Then the phone.</p>
+        <h1 class="display">Get help with water damage</h1>
+        <p class="lede">Choose what happened to open safety information. These steps are not a submitted request for service. Call if you need urgent help.</p>
         <div class="stack">
           {
             firstHourPages.map((p) => (
               <a class="btn btn--ghost" href={`${vancouver.path}/first-hour/${p.slug}/`} style="width:100%;justify-content:flex-start">
-                {p.title}
+                {p.h1}
               </a>
             ))
           }
