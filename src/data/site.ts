@@ -5,6 +5,7 @@ export const brand = {
   domain: "calderrestoration.com",
   caDomain: "calderrestoration.ca",
   origin: "https://calderrestoration.com",
+  gtmId: "GTM-WSTX45LN",
 } as const;
 
 export const vancouver = {

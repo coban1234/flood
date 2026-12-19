@@ -31,6 +31,13 @@ const ogLocale = lang.replace("-", "_");
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Google tag (gtm.js) -->
+    <script async src={`https://www.googletagmanager.com/gtm.js?id=${brand.gtmId}`}></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
     <title>{title}</title>
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex, follow" />}
@@ -64,6 +71,14 @@ const ogLocale = lang.replace("-", "_");
     <slot name="head" />
   </head>
   <body class={systemFonts ? "is-emergency" : undefined}>
+    <noscript>
+      <iframe
+        src={`https://www.googletagmanager.com/ns.html?id=${brand.gtmId}`}
+        height="0"
+        width="0"
+        style="display:none;visibility:hidden"
+        title="Google Tag Manager"></iframe>
+    </noscript>
     <a class="skip" href="#main">Skip to content</a>
     <slot />
   </body>
